@@ -5,3 +5,5 @@
 /nbproject/private/
 #ignore .commitinfo created by ioBroker release script
 .commitinfo
+/tools/XSD/
+*.xsd

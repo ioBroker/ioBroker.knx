@@ -1,8 +1,34 @@
 {
   "common": {
       "name": "knx",
-      "version": "2.0.40",
+      "version": "2.0.50",
       "news": {
+          "2.0.50": {
+              "en": "KNX IP Secure (TCP Tunneling & .knxkeys), ETS import review dialog & hot-reload, revamped Direct Link with Status-GA coexistence & DPT1 Toggle, GA-Tools Direct Control, TypeScript migration, KNX Repeat/Priority fixes, updated illustrated docs",
+              "de": "KNX IP Secure (TCP Tunneling & .knxkeys), ETS-Import-Prüfdialog & Hot-Reload, überarbeiteter Direct Link mit Status-GA-Koexistenz & DPT1-Toggle, GA-Tools Direktsteuerung, TypeScript-Migration, KNX Repeat-/Priority-Fixes, neue bebilderte Dokumentation",
+              "ru": "KNX IP Secure (TCP Tunneling и .knxkeys), диалог проверки импорта ETS и hot-reload, обновлённый Direct Link с поддержкой Status-GA и DPT1 Toggle, прямое управление в GA-Tools, миграция на TypeScript, исправления флагов KNX Repeat/Priority, обновлённая документация",
+              "pt": "KNX IP Secure (TCP Tunneling e .knxkeys), diálogo de revisão de importação ETS e hot-reload, Direct Link renovado com coexistência Status-GA e DPT1 Toggle, controlo direto em GA-Tools, migração para TypeScript, correções KNX Repeat/Priority, documentação ilustrada atualizada",
+              "nl": "KNX IP Secure (TCP Tunneling & .knxkeys), ETS-import reviewdialoog & hot-reload, vernieuwde Direct Link met Status-GA-coëxistentie & DPT1 Toggle, GA-Tools Direct Control, TypeScript-migratie, KNX Repeat/Priority-fixes, vernieuwde geïllustreerde documentatie",
+              "fr": "KNX IP Secure (TCP Tunneling & .knxkeys), dialogue de vérification d'import ETS & hot-reload, Direct Link repensé avec coexistence Status-GA & DPT1 Toggle, contrôle direct GA-Tools, migration TypeScript, corrections KNX Repeat/Priority, documentation illustrée mise à jour",
+              "it": "KNX IP Secure (TCP Tunneling & .knxkeys), finestra di revisione import ETS & hot-reload, Direct Link rinnovato con coesistenza Status-GA & DPT1 Toggle, controllo diretto GA-Tools, migrazione TypeScript, correzioni KNX Repeat/Priority, documentazione illustrata aggiornata",
+              "es": "KNX IP Secure (TCP Tunneling y .knxkeys), diálogo de revisión de importación ETS y hot-reload, Direct Link renovado con coexistencia Status-GA y DPT1 Toggle, control directo en GA-Tools, migración a TypeScript, correcciones KNX Repeat/Priority, documentación ilustrada actualizada",
+              "pl": "KNX IP Secure (TCP Tunneling i .knxkeys), okno weryfikacji importu ETS i hot-reload, odnowiony Direct Link ze współistnieniem Status-GA i DPT1 Toggle, bezpośrednie sterowanie w GA-Tools, migracja do TypeScript, poprawki KNX Repeat/Priority, zaktualizowana ilustrowana dokumentacja",
+              "uk": "KNX IP Secure (TCP Tunneling та .knxkeys), діалог перевірки імпорту ETS і hot-reload, оновлений Direct Link із підтримкою Status-GA та DPT1 Toggle, пряме керування в GA-Tools, міграція на TypeScript, виправлення KNX Repeat/Priority, оновлена ілюстрована документація",
+              "zh-cn": "新增 KNX IP Secure（TCP 隧道与 .knxkeys）、ETS 导入审查对话框与热重载、全面升级 Direct Link（支持与 Status-GA 共存及 DPT1 切换）、GA-Tools 直接控制、TypeScript 迁移、KNX Repeat/Priority 标志修复及图文文档更新"
+          },
+          "2.0.41": {
+              "en": "updated dependecies",
+              "de": "aktualisierte Abhängigkeiten",
+              "ru": "обновленные зависимости",
+              "pt": "dependências atualizadas",
+              "nl": "bijgewerkte afhankelijkheden",
+              "fr": "dépendances mises à jour",
+              "it": "dipendenze aggiornate",
+              "es": "dependencias actualizadas",
+              "pl": "zaktualizowane zależności",
+              "uk": "оновлені залежності",
+              "zh-cn": "更新依赖项"
+          },
           "2.0.40": {
               "en": "fixed connection state response handling\n",
               "de": "feste verbindungszustandsantworthandhabung\n",
@@ -80,45 +106,6 @@
               "pl": "problem niestabilnego połączenia knx-",
               "uk": "нестабільна проблема з'єднання knx",
               "zh-cn": "解决了不稳定的 knx 连接问题"
-          },
-          "2.0.31": {
-              "en": "updated import scheme for ETS v6.3.1",
-              "de": "aktualisierte Einfuhrregelung für ETS v6.3.1",
-              "ru": "обновленная схема импорта ETS v6.3.1",
-              "pt": "sistema de importação atualizado para ETS v6.3.1",
-              "nl": "bijgewerkte invoerregeling voor ETS v6.3.1",
-              "fr": "système d'importation actualisé pour le SEQE v6.3.1",
-              "it": "schema di importazione aggiornato per ETS v6.3.1",
-              "es": "plan de importación actualizado para ETS v6.3.1",
-              "pl": "zaktualizowany system przywozu ETS v6.3.1",
-              "uk": "оновлена схема імпорту для ETS v6.3.1",
-              "zh-cn": "更新ETS v6.3.1 的导入方案"
-          },
-          "2.0.30": {
-              "en": "fixed GUI errors, starting redesign GA-Tools",
-              "de": "gUI Fehler behoben, GA-Tools neu gestaltet",
-              "ru": "фиксированные ошибки GUI, начав редизайн GA-Tools",
-              "pt": "erros de GUI fixos, começando redesign GA-Tools",
-              "nl": "vaste GUI-fouten, start met herontwerp GA-tools",
-              "fr": "erreurs d'interface graphique corrigées, démarrage redessiner GA-Tools",
-              "it": "errori GUI fissi, riprogettazione iniziale GA-Tools",
-              "es": "errores de GUI fijos, empezando a rediseñar GA-Herramientas",
-              "pl": "stałe błędy GUI, począwszy od zmiany projektu GA- Narzędzia",
-              "uk": "виправлені помилки інтерфейсу, починаючи редизайн GA-Tools",
-              "zh-cn": "固定的图形用户界面错误, 开始重新设计 GA- Tools"
-          },
-          "2.0.29": {
-              "en": "updated import filter for ETSv 6.3.0",
-              "de": "aktualisierter Importfilter für ETSv 6.3.0",
-              "ru": "обновленный импортный фильтр для ETSv 6.3.0",
-              "pt": "filtro de importação atualizado para ETSv 6.3.0",
-              "nl": "bijgewerkt importfilter voor ETSv 6.3.0",
-              "fr": "filtre d'importation mis à jour pour ETSv 6.3.0",
-              "it": "filtro di importazione aggiornato per ETSv 6.3.0",
-              "es": "filtro de importación actualizado para ETSv 6.3.0",
-              "pl": "zaktualizowany filtr importu dla ETSv 6.3.0",
-              "uk": "оновлений імпортний фільтр для ETSv 6.3.0",
-              "zh-cn": "eTSv 6.3.0 更新的导入过滤器"
           }
       },
       "titleLang": {
@@ -254,11 +241,19 @@
       ],
       "tier": 2,
       "licenseInformation": {
-          "link": "https://raw.githubusercontent.com/ioBroker/ioBroker.knx/master/LICENSE",
+          "link": "https://iobroker.net/www/pricing",
           "type": "limited",
           "license": "CC-BY-NC-4.0"
       }
   },
+  "encryptedNative": [
+    "secureUserPassword",
+    "secureDeviceAuthCode"
+  ],
+  "protectedNative": [
+    "secureUserPassword",
+    "secureDeviceAuthCode"
+  ],
   "native": {
     "useBooleans": true,
     "gwip": "127.0.0.1",
@@ -267,7 +262,12 @@
     "onlyAddNewObjects": true,
     "license": "",
     "frameInterval": 30,
-    "bind": "0.0.0.0"
+    "bind": "0.0.0.0",
+    "secureEnabled": false,
+    "secureUserId": 2,
+    "secureUserPassword": "",
+    "secureDeviceAuthCode": "",
+    "secureTunnelAddress": ""
   },
   "objects": [],
   "instanceObjects": [

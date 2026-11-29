@@ -46,20 +46,22 @@
             // Fallback-URL absolut: nutzt aktuellen Host/Port (z. B. https://<host>:8081)
             const fallback = `${protocol}//${hostname}:${isViteDev ? '8081' : (port || (protocol === 'https:' ? '443' : '80'))}/lib/js/socket.io.js`;
             let triedFallback = false;
-            script.onerror = function () {
+            script.onerror = function() {
                 if (!triedFallback) {
                     triedFallback = true;
                     script.src = fallback;
                 } else {
-                    setTimeout(function () { window.location.reload(); }, 5000);
+                    setTimeout(function() {
+                        window.location.reload();
+                    }, 5000);
                 }
             };
             script.src = src;
             document.head.appendChild(script);
         </script>
         <title>KNX settings</title>
-      <script type="module" crossorigin src="./assets/index-BeBoQwx8.js"></script>
-      <link rel="stylesheet" crossorigin href="./assets/index-Bd3GtHgn.css">
+      <script type="module" crossorigin src="./assets/index-DNCzRYLN.js"></script>
+      <link rel="stylesheet" crossorigin href="./assets/index-CJ_AWUR4.css">
     </head>
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
